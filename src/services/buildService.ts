@@ -13,6 +13,10 @@ export class BuildService {
             throw new Error('Build name cannot be empty');
         }
 
+        if (input.role === 'survivor' && input.addons && !input.item) {
+            throw new Error('Survivor builds cannot have addons without an item');
+        }
+
         throw new Error('Not implemented yet');
     }
 }
