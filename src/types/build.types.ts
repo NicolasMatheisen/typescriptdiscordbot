@@ -1,6 +1,6 @@
 export type Role = 'killer' | 'survivor';
 export type BuildPerks = [string, string?, string?, string?];
-export type BuildAddons = [string, string?];
+export type BuildAddons = [string?, string?];
 
 export interface BaseBuild {
     id: string;

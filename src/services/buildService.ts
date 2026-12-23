@@ -25,6 +25,10 @@ export class BuildService {
             throw new Error('Addons cannot be duplicated');
         }
 
+        if (input.perks.length > 4) {
+            throw new Error('A build cannot have more than 4 perks');
+        }
+
         throw new Error('Not implemented yet');
     }
 }
