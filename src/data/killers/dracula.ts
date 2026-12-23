@@ -1,99 +1,33 @@
 import type { Killer } from './types';
 
 export const DRACULA: Killer = {
-  "name": "Dracula",
-  "power": "Transformation",
-  "unique_perks": [
-    {
-      "name": "Hex: Wretched Fate"
-    },
-    {
-      "name": "Human Greed"
-    },
-    {
-      "name": "Dominance"
-    }
+  name: "Dracula",
+  power: "Transformation",
+  unique_perks: [
+    { name: "Hex: Wretched Fate" },
+    { name: "Human Greed" },
+    { name: "Dominance" }
   ],
-  "addons": [
-    {
-      "name": "Crystal Ball",
-      "rarity": "Common"
-    },
-    {
-      "name": "Raven's Feather",
-      "rarity": "Common"
-    },
-    {
-      "name": "Tattered Headband",
-      "rarity": "Common"
-    },
-    {
-      "name": "Trickster's Glove",
-      "rarity": "Common"
-    },
-    {
-      "name": "Glass Eye",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Lantern of Revealing",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Potion of Speed",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Ring of Spell Storing",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Ring of Telekinesis",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Boots of Speed",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Cloak of Elvenkind",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Ornate Horn",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Pearl of Power",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Staff of Withering",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Bag of Holding",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Cloak of Invisibility",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Dragontooth Dagger",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Robe of Eyes",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Iridescent Book of Vile Darkness",
-      "rarity": "Ultra Rare"
-    },
-    {
-      "name": "Vorpal Sword",
-      "rarity": "Ultra Rare"
-    }
+  addons: [
+    { name: "Crystal Ball", rarity: "Common" },
+    { name: "Raven's Feather", rarity: "Common" },
+    { name: "Tattered Headband", rarity: "Common" },
+    { name: "Trickster's Glove", rarity: "Common" },
+    { name: "Glass Eye", rarity: "Uncommon" },
+    { name: "Lantern of Revealing", rarity: "Uncommon" },
+    { name: "Potion of Speed", rarity: "Uncommon" },
+    { name: "Ring of Spell Storing", rarity: "Uncommon" },
+    { name: "Ring of Telekinesis", rarity: "Uncommon" },
+    { name: "Boots of Speed", rarity: "Rare" },
+    { name: "Cloak of Elvenkind", rarity: "Rare" },
+    { name: "Ornate Horn", rarity: "Rare" },
+    { name: "Pearl of Power", rarity: "Rare" },
+    { name: "Staff of Withering", rarity: "Rare" },
+    { name: "Bag of Holding", rarity: "Very Rare" },
+    { name: "Cloak of Invisibility", rarity: "Very Rare" },
+    { name: "Dragontooth Dagger", rarity: "Very Rare" },
+    { name: "Robe of Eyes", rarity: "Very Rare" },
+    { name: "Iridescent Book of Vile Darkness", rarity: "Ultra Rare" },
+    { name: "Vorpal Sword", rarity: "Ultra Rare" }
   ]
 };
