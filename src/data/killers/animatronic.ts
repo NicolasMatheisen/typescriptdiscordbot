@@ -1,4 +1,6 @@
-export const ANIMATRONIC = {
+import type { Killer } from './types';
+
+export const ANIMATRONIC: Killer = {
   name: "The Animatronic",
   power: "Fazbear's Fright",
   unique_perks: [
@@ -28,4 +30,4 @@ export const ANIMATRONIC = {
     { name: "Faz-Coin", rarity: "Ultra Rare" },
     { name: "Iridescent Remnant", rarity: "Ultra Rare" }
   ]
-} as const;
+};
