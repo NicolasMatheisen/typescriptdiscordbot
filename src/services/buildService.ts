@@ -17,6 +17,14 @@ export class BuildService {
             throw new Error('Survivor builds cannot have addons without an item');
         }
 
+        if (input.perks.length !== new Set(input.perks).size) {
+            throw new Error('Perks cannot be duplicated');
+        }
+
+        if (input.addons && input.addons.length !== new Set(input.addons).size) {
+            throw new Error('Addons cannot be duplicated');
+        }
+
         throw new Error('Not implemented yet');
     }
 }
