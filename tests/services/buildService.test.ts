@@ -68,4 +68,17 @@ describe('BuildService', () => {
             })
         ).toThrow('Build name cannot be empty');
     });
+
+    it("rejects add-ons belonging to another killer", async () => {
+        await expect(
+            buildService.createBuild({
+                authorId: '123456789012345678',
+                role: "killer",
+                killerName: "trapper",
+                buildName: "Invalid Cross-Killer Build",
+                perks: ["perk-1"],
+                addons: ["wraith-addon-1"],
+            })
+        ).rejects.toThrow(/addon|killer/i);
+    });
 });
