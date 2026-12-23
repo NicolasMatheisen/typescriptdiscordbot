@@ -1,99 +1,33 @@
 import type { Killer } from './types';
 
 export const TERRIFIER: Killer = {
-  "name": "The Terrifier",
-  "power": "Bag of Toys",
-  "unique_perks": [
-    {
-      "name": "Funny Business"
-    },
-    {
-      "name": "Kill Spree"
-    },
-    {
-      "name": "Laughingstock"
-    }
+  name: "The Terrifier",
+  power: "Bag of Toys",
+  unique_perks: [
+    { name: "Funny Business" },
+    { name: "Kill Spree" },
+    { name: "Laughingstock" }
   ],
-  "addons": [
-    {
-      "name": "Allie's Scalp",
-      "rarity": "Common"
-    },
-    {
-      "name": "Blackened Heart",
-      "rarity": "Common"
-    },
-    {
-      "name": "Bottle of Bleach",
-      "rarity": "Common"
-    },
-    {
-      "name": "Mike's Phone",
-      "rarity": "Common"
-    },
-    {
-      "name": "Bloodstained Bullet",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Brooke's Pustule",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Burnt Wings",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Shiny Tricycle",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Sienna's Flesh",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Candy Head Bowl",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Dead Opossum",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Emily",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Thornton Salt",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Victoria's Eye",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Art Crispies",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Explosive Gift",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Jonathan's Skull",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Wacky Jacks",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Duct Tape",
-      "rarity": "Ultra Rare"
-    },
-    {
-      "name": "The Ninth Circle",
-      "rarity": "Ultra Rare"
-    }
+  addons: [
+    { name: "Allie's Scalp", rarity: "Common" },
+    { name: "Blackened Heart", rarity: "Common" },
+    { name: "Bottle of Bleach", rarity: "Common" },
+    { name: "Mike's Phone", rarity: "Common" },
+    { name: "Bloodstained Bullet", rarity: "Uncommon" },
+    { name: "Brooke's Pustule", rarity: "Uncommon" },
+    { name: "Burnt Wings", rarity: "Uncommon" },
+    { name: "Shiny Tricycle", rarity: "Uncommon" },
+    { name: "Sienna's Flesh", rarity: "Uncommon" },
+    { name: "Candy Head Bowl", rarity: "Rare" },
+    { name: "Dead Opossum", rarity: "Rare" },
+    { name: "Emily", rarity: "Rare" },
+    { name: "Thornton Salt", rarity: "Rare" },
+    { name: "Victoria's Eye", rarity: "Rare" },
+    { name: "Art Crispies", rarity: "Very Rare" },
+    { name: "Explosive Gift", rarity: "Very Rare" },
+    { name: "Jonathan's Skull", rarity: "Very Rare" },
+    { name: "Wacky Jacks", rarity: "Very Rare" },
+    { name: "Duct Tape", rarity: "Ultra Rare" },
+    { name: "The Ninth Circle", rarity: "Ultra Rare" }
   ]
 };

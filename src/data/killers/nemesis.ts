@@ -1,103 +1,33 @@
 import type { Killer } from './types';
 
 export const NEMESIS: Killer = {
-  "name": "The Nemesis",
-  "power": "T-Virus",
-  "unique_perks": [
-    {
-      "name": "Eruption",
-      "tags": [
-        "generator_kick",
-        "generator_regression"
-      ]
-    },
-    {
-      "name": "Hysteria"
-    },
-    {
-      "name": "Lethal Pursuer"
-    }
+  name: "The Nemesis",
+  power: "T-Virus",
+  unique_perks: [
+    { name: "Eruption", tags: ["generator_kick", "generator_regression"] },
+    { name: "Hysteria" },
+    { name: "Lethal Pursuer" }
   ],
-  "addons": [
-    {
-      "name": "Brian's Intestine",
-      "rarity": "Common"
-    },
-    {
-      "name": "Damaged Syringe",
-      "rarity": "Common"
-    },
-    {
-      "name": "S.T.A.R.S. Field Combat Manual",
-      "rarity": "Common"
-    },
-    {
-      "name": "Visitor Wristband",
-      "rarity": "Common"
-    },
-    {
-      "name": "Admin Wristband",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Marvin's Blood",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Mikhail's Eye",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Umbrella Badge",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Zombie Heart",
-      "rarity": "Uncommon"
-    },
-    {
-      "name": "Licker Tongue",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Plant 43 Vines",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Serotonin Injector",
-      "rarity": "Rare"
-    },
-    {
-      "name": "T-Virus Sample",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Tyrant Gore",
-      "rarity": "Rare"
-    },
-    {
-      "name": "Broken Recovery Coin",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Depleted Ink Ribbon",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Jill's Sandwich",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Ne-α Parasite",
-      "rarity": "Very Rare"
-    },
-    {
-      "name": "Iridescent Umbrella Badge",
-      "rarity": "Ultra Rare"
-    },
-    {
-      "name": "Shattered S.T.A.R.S. Badge",
-      "rarity": "Ultra Rare"
-    }
+  addons: [
+    { name: "Brian's Intestine", rarity: "Common" },
+    { name: "Damaged Syringe", rarity: "Common" },
+    { name: "S.T.A.R.S. Field Combat Manual", rarity: "Common" },
+    { name: "Visitor Wristband", rarity: "Common" },
+    { name: "Admin Wristband", rarity: "Uncommon" },
+    { name: "Marvin's Blood", rarity: "Uncommon" },
+    { name: "Mikhail's Eye", rarity: "Uncommon" },
+    { name: "Umbrella Badge", rarity: "Uncommon" },
+    { name: "Zombie Heart", rarity: "Uncommon" },
+    { name: "Licker Tongue", rarity: "Rare" },
+    { name: "Plant 43 Vines", rarity: "Rare" },
+    { name: "Serotonin Injector", rarity: "Rare" },
+    { name: "T-Virus Sample", rarity: "Rare" },
+    { name: "Tyrant Gore", rarity: "Rare" },
+    { name: "Broken Recovery Coin", rarity: "Very Rare" },
+    { name: "Depleted Ink Ribbon", rarity: "Very Rare" },
+    { name: "Jill's Sandwich", rarity: "Very Rare" },
+    { name: "Ne-α Parasite", rarity: "Very Rare" },
+    { name: "Iridescent Umbrella Badge", rarity: "Ultra Rare" },
+    { name: "Shattered S.T.A.R.S. Badge", rarity: "Ultra Rare" }
   ]
 };
